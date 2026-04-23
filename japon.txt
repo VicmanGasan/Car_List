@@ -2,3 +2,4 @@ Toyota
 Honda
 Nissan
 Mazda
+Subaru
